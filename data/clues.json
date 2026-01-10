@@ -1,0 +1,626 @@
+{
+  "puzzle_47": {
+    "rows": [
+      {
+        "index": 2,
+        "dir": "right",
+        "color": "white",
+        "shape": "circle"
+      },
+      {
+        "index": 3,
+        "dir": "right",
+        "color": "black",
+        "shape": "circle"
+      },
+      {
+        "index": 4,
+        "dir": "right",
+        "color": "black",
+        "shape": "circle"
+      },
+      {
+        "index": 3,
+        "dir": "left",
+        "color": "white",
+        "shape": "square"
+      },
+      {
+        "index": 4,
+        "dir": "left",
+        "color": "white",
+        "shape": "triangle"
+      },
+      {
+        "index": 5,
+        "dir": "left",
+        "color": "white",
+        "shape": "circle"
+      },
+      {
+        "index": 6,
+        "dir": "left",
+        "color": "black",
+        "shape": "square"
+      }
+    ],
+    "cols": [
+      {
+        "index": 2,
+        "dir": "down",
+        "color": "black",
+        "shape": "diamond"
+      },
+      {
+        "index": 4,
+        "dir": "down",
+        "color": "black",
+        "shape": "triangle"
+      },
+      {
+        "index": 5,
+        "dir": "down",
+        "color": "black",
+        "shape": "diamond"
+      },
+      {
+        "index": 2,
+        "dir": "up",
+        "color": "black",
+        "shape": "triangle"
+      },
+      {
+        "index": 3,
+        "dir": "up",
+        "color": "black",
+        "shape": "diamond"
+      },
+      {
+        "index": 4,
+        "dir": "up",
+        "color": "white",
+        "shape": "diamond"
+      },
+      {
+        "index": 6,
+        "dir": "up",
+        "color": "black",
+        "shape": "diamond"
+      }
+    ]
+  },
+  "puzzle_83": {
+    "rows": [
+      {
+        "index": 3,
+        "dir": "right",
+        "color": "white",
+        "shape": "circle"
+      },
+      {
+        "index": 4,
+        "dir": "right",
+        "color": "white",
+        "shape": "triangle"
+      },
+      {
+        "index": 2,
+        "dir": "left",
+        "color": "white",
+        "shape": "triangle"
+      },
+      {
+        "index": 3,
+        "dir": "left",
+        "color": "black",
+        "shape": "square"
+      },
+      {
+        "index": 4,
+        "dir": "left",
+        "color": "black",
+        "shape": "circle"
+      },
+      {
+        "index": 5,
+        "dir": "left",
+        "color": "black",
+        "shape": "triangle"
+      }
+    ],
+    "cols": [
+      {
+        "index": 1,
+        "dir": "down",
+        "color": "white",
+        "shape": "diamond"
+      },
+      {
+        "index": 2,
+        "dir": "down",
+        "color": "white",
+        "shape": "circle"
+      },
+      {
+        "index": 3,
+        "dir": "down",
+        "color": "black",
+        "shape": "circle"
+      },
+      {
+        "index": 5,
+        "dir": "down",
+        "color": "black",
+        "shape": "circle"
+      },
+      {
+        "index": 1,
+        "dir": "up",
+        "color": "black",
+        "shape": "circle"
+      },
+      {
+        "index": 3,
+        "dir": "up",
+        "color": "white",
+        "shape": "square"
+      },
+      {
+        "index": 4,
+        "dir": "up",
+        "color": "white",
+        "shape": "circle"
+      },
+      {
+        "index": 6,
+        "dir": "up",
+        "color": "black",
+        "shape": "square"
+      }
+    ]
+  },
+  "puzzle_107": {
+    "rows": [
+      {
+        "index": 1,
+        "dir": "right",
+        "color": "white",
+        "shape": "triangle"
+      },
+      {
+        "index": 3,
+        "dir": "right",
+        "color": "black",
+        "shape": "square"
+      },
+      {
+        "index": 4,
+        "dir": "right",
+        "color": "white",
+        "shape": "square"
+      },
+      {
+        "index": 5,
+        "dir": "right",
+        "color": "white",
+        "shape": "square"
+      },
+      {
+        "index": 2,
+        "dir": "left",
+        "color": "white",
+        "shape": "diamond"
+      },
+      {
+        "index": 4,
+        "dir": "left",
+        "color": "black",
+        "shape": "circle"
+      },
+      {
+        "index": 6,
+        "dir": "left",
+        "color": "white",
+        "shape": "circle"
+      }
+    ],
+    "cols": [
+      {
+        "index": 1,
+        "dir": "down",
+        "color": "black",
+        "shape": "diamond"
+      },
+      {
+        "index": 3,
+        "dir": "down",
+        "color": "white",
+        "shape": "square"
+      },
+      {
+        "index": 5,
+        "dir": "down",
+        "color": "black",
+        "shape": "diamond"
+      },
+      {
+        "index": 6,
+        "dir": "down",
+        "color": "black",
+        "shape": "square"
+      },
+      {
+        "index": 1,
+        "dir": "up",
+        "color": "black",
+        "shape": "triangle"
+      },
+      {
+        "index": 3,
+        "dir": "up",
+        "color": "black",
+        "shape": "circle"
+      },
+      {
+        "index": 4,
+        "dir": "up",
+        "color": "black",
+        "shape": "diamond"
+      },
+      {
+        "index": 6,
+        "dir": "up",
+        "color": "white",
+        "shape": "diamond"
+      }
+    ]
+  },
+  "puzzle_143": {
+    "rows": [
+      {
+        "index": 3,
+        "dir": "right",
+        "color": "white",
+        "shape": "square"
+      },
+      {
+        "index": 6,
+        "dir": "right",
+        "color": "white",
+        "shape": "triangle"
+      },
+      {
+        "index": 2,
+        "dir": "left",
+        "color": "white",
+        "shape": "diamond"
+      },
+      {
+        "index": 3,
+        "dir": "left",
+        "color": "black",
+        "shape": "circle"
+      },
+      {
+        "index": 5,
+        "dir": "left",
+        "color": "white",
+        "shape": "square"
+      },
+      {
+        "index": 6,
+        "dir": "left",
+        "color": "black",
+        "shape": "square"
+      }
+    ],
+    "cols": [
+      {
+        "index": 2,
+        "dir": "down",
+        "color": "white",
+        "shape": "circle"
+      },
+      {
+        "index": 5,
+        "dir": "down",
+        "color": "white",
+        "shape": "diamond"
+      },
+      {
+        "index": 6,
+        "dir": "down",
+        "color": "black",
+        "shape": "square"
+      },
+      {
+        "index": 3,
+        "dir": "up",
+        "color": "black",
+        "shape": "circle"
+      },
+      {
+        "index": 4,
+        "dir": "up",
+        "color": "black",
+        "shape": "triangle"
+      },
+      {
+        "index": 5,
+        "dir": "up",
+        "color": "white",
+        "shape": "circle"
+      },
+      {
+        "index": 6,
+        "dir": "up",
+        "color": "black",
+        "shape": "diamond"
+      }
+    ]
+  },
+  "puzzle_179": {
+    "rows": [
+      {
+        "index": 3,
+        "dir": "right",
+        "color": "white",
+        "shape": "square"
+      },
+      {
+        "index": 4,
+        "dir": "right",
+        "color": "black",
+        "shape": "triangle"
+      },
+      {
+        "index": 5,
+        "dir": "right",
+        "color": "black",
+        "shape": "square"
+      },
+      {
+        "index": 6,
+        "dir": "right",
+        "color": "white",
+        "shape": "diamond"
+      },
+      {
+        "index": 2,
+        "dir": "left",
+        "color": "black",
+        "shape": "diamond"
+      },
+      {
+        "index": 5,
+        "dir": "left",
+        "color": "black",
+        "shape": "triangle"
+      }
+    ],
+    "cols": [
+      {
+        "index": 1,
+        "dir": "down",
+        "color": "white",
+        "shape": "triangle"
+      },
+      {
+        "index": 3,
+        "dir": "down",
+        "color": "white",
+        "shape": "triangle"
+      },
+      {
+        "index": 5,
+        "dir": "down",
+        "color": "black",
+        "shape": "square"
+      },
+      {
+        "index": 2,
+        "dir": "up",
+        "color": "white",
+        "shape": "square"
+      },
+      {
+        "index": 4,
+        "dir": "up",
+        "color": "white",
+        "shape": "diamond"
+      },
+      {
+        "index": 5,
+        "dir": "up",
+        "color": "black",
+        "shape": "diamond"
+      },
+      {
+        "index": 6,
+        "dir": "up",
+        "color": "white",
+        "shape": "circle"
+      }
+    ]
+  },
+  "puzzle_215": {
+    "rows": [
+      {
+        "index": 2,
+        "dir": "right",
+        "color": "white",
+        "shape": "diamond"
+      },
+      {
+        "index": 3,
+        "dir": "right",
+        "color": "black",
+        "shape": "triangle"
+      },
+      {
+        "index": 5,
+        "dir": "right",
+        "color": "black",
+        "shape": "diamond"
+      },
+      {
+        "index": 4,
+        "dir": "left",
+        "color": "black",
+        "shape": "triangle"
+      },
+      {
+        "index": 5,
+        "dir": "left",
+        "color": "white",
+        "shape": "triangle"
+      },
+      {
+        "index": 6,
+        "dir": "left",
+        "color": "white",
+        "shape": "diamond"
+      }
+    ],
+    "cols": [
+      {
+        "index": 2,
+        "dir": "down",
+        "color": "black",
+        "shape": "diamond"
+      },
+      {
+        "index": 3,
+        "dir": "down",
+        "color": "white",
+        "shape": "square"
+      },
+      {
+        "index": 5,
+        "dir": "down",
+        "color": "white",
+        "shape": "diamond"
+      },
+      {
+        "index": 1,
+        "dir": "up",
+        "color": "black",
+        "shape": "circle"
+      },
+      {
+        "index": 2,
+        "dir": "up",
+        "color": "black",
+        "shape": "circle"
+      },
+      {
+        "index": 4,
+        "dir": "up",
+        "color": "white",
+        "shape": "square"
+      },
+      {
+        "index": 5,
+        "dir": "up",
+        "color": "black",
+        "shape": "square"
+      }
+    ]
+  },
+  "puzzle_251": {
+    "rows": [
+      {
+        "index": 1,
+        "dir": "right",
+        "color": "white",
+        "shape": "triangle"
+      },
+      {
+        "index": 4,
+        "dir": "right",
+        "color": "white",
+        "shape": "triangle"
+      },
+      {
+        "index": 5,
+        "dir": "right",
+        "color": "black",
+        "shape": "diamond"
+      },
+      {
+        "index": 1,
+        "dir": "left",
+        "color": "black",
+        "shape": "diamond"
+      },
+      {
+        "index": 3,
+        "dir": "left",
+        "color": "white",
+        "shape": "square"
+      },
+      {
+        "index": 4,
+        "dir": "left",
+        "color": "black",
+        "shape": "diamond"
+      },
+      {
+        "index": 6,
+        "dir": "left",
+        "color": "white",
+        "shape": "square"
+      }
+    ],
+    "cols": [
+      {
+        "index": 2,
+        "dir": "down",
+        "color": "white",
+        "shape": "diamond"
+      },
+      {
+        "index": 3,
+        "dir": "down",
+        "color": "black",
+        "shape": "circle"
+      },
+      {
+        "index": 4,
+        "dir": "down",
+        "color": "white",
+        "shape": "square"
+      },
+      {
+        "index": 6,
+        "dir": "down",
+        "color": "white",
+        "shape": "diamond"
+      },
+      {
+        "index": 1,
+        "dir": "up",
+        "color": "black",
+        "shape": "triangle"
+      },
+      {
+        "index": 3,
+        "dir": "up",
+        "color": "white",
+        "shape": "triangle"
+      },
+      {
+        "index": 4,
+        "dir": "up",
+        "color": "white",
+        "shape": "triangle"
+      },
+      {
+        "index": 5,
+        "dir": "up",
+        "color": "black",
+        "shape": "square"
+      }
+    ]
+  }
+}

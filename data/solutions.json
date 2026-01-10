@@ -1,0 +1,408 @@
+{
+  "puzzle_107": {
+    "grid": [
+      [
+        "diamond",
+        "blank",
+        "triangle",
+        "circle",
+        "blank",
+        "square"
+      ],
+      [
+        "blank",
+        "circle",
+        "blank",
+        "square",
+        "diamond",
+        "triangle"
+      ],
+      [
+        "square",
+        "blank",
+        "blank",
+        "triangle",
+        "circle",
+        "diamond"
+      ],
+      [
+        "blank",
+        "triangle",
+        "square",
+        "diamond",
+        "blank",
+        "circle"
+      ],
+      [
+        "circle",
+        "square",
+        "diamond",
+        "blank",
+        "triangle",
+        "blank"
+      ],
+      [
+        "triangle",
+        "diamond",
+        "circle",
+        "blank",
+        "square",
+        "blank"
+      ]
+    ],
+    "metrics": {
+      "inferences": 256321,
+      "time_sec": 0.04231232600000001
+    },
+    "status": "success",
+    "logs": []
+  },
+  "puzzle_47": {
+    "grid": [
+      [
+        "square",
+        "diamond",
+        "blank",
+        "triangle",
+        "blank",
+        "circle"
+      ],
+      [
+        "diamond",
+        "circle",
+        "square",
+        "blank",
+        "blank",
+        "triangle"
+      ],
+      [
+        "circle",
+        "blank",
+        "triangle",
+        "square",
+        "diamond",
+        "blank"
+      ],
+      [
+        "blank",
+        "blank",
+        "circle",
+        "diamond",
+        "triangle",
+        "square"
+      ],
+      [
+        "triangle",
+        "square",
+        "blank",
+        "blank",
+        "circle",
+        "diamond"
+      ],
+      [
+        "blank",
+        "triangle",
+        "diamond",
+        "circle",
+        "square",
+        "blank"
+      ]
+    ],
+    "metrics": {
+      "inferences": 1166274,
+      "time_sec": 0.15449754699999999
+    },
+    "status": "success",
+    "logs": []
+  },
+  "puzzle_83": {
+    "grid": [
+      [
+        "triangle",
+        "square",
+        "blank",
+        "diamond",
+        "circle",
+        "blank"
+      ],
+      [
+        "blank",
+        "blank",
+        "circle",
+        "square",
+        "triangle",
+        "diamond"
+      ],
+      [
+        "diamond",
+        "circle",
+        "triangle",
+        "blank",
+        "square",
+        "blank"
+      ],
+      [
+        "square",
+        "triangle",
+        "blank",
+        "blank",
+        "diamond",
+        "circle"
+      ],
+      [
+        "blank",
+        "diamond",
+        "square",
+        "circle",
+        "blank",
+        "triangle"
+      ],
+      [
+        "circle",
+        "blank",
+        "diamond",
+        "triangle",
+        "blank",
+        "square"
+      ]
+    ],
+    "metrics": {
+      "inferences": 610317,
+      "time_sec": 0.08912709699999999
+    },
+    "status": "success",
+    "logs": []
+  },
+  "puzzle_143": {
+    "grid": [
+      [
+        "blank",
+        "blank",
+        "diamond",
+        "circle",
+        "triangle",
+        "square"
+      ],
+      [
+        "circle",
+        "square",
+        "blank",
+        "diamond",
+        "blank",
+        "triangle"
+      ],
+      [
+        "blank",
+        "blank",
+        "triangle",
+        "square",
+        "diamond",
+        "circle"
+      ],
+      [
+        "square",
+        "circle",
+        "blank",
+        "triangle",
+        "blank",
+        "diamond"
+      ],
+      [
+        "triangle",
+        "diamond",
+        "square",
+        "blank",
+        "circle",
+        "blank"
+      ],
+      [
+        "diamond",
+        "triangle",
+        "circle",
+        "blank",
+        "square",
+        "blank"
+      ]
+    ],
+    "metrics": {
+      "inferences": 390270,
+      "time_sec": 0.05930779400000001
+    },
+    "status": "success",
+    "logs": []
+  },
+  "puzzle_179": {
+    "grid": [
+      [
+        "blank",
+        "triangle",
+        "diamond",
+        "circle",
+        "blank",
+        "square"
+      ],
+      [
+        "blank",
+        "circle",
+        "triangle",
+        "blank",
+        "square",
+        "diamond"
+      ],
+      [
+        "diamond",
+        "blank",
+        "blank",
+        "square",
+        "triangle",
+        "circle"
+      ],
+      [
+        "triangle",
+        "square",
+        "blank",
+        "diamond",
+        "circle",
+        "blank"
+      ],
+      [
+        "square",
+        "blank",
+        "circle",
+        "blank",
+        "diamond",
+        "triangle"
+      ],
+      [
+        "circle",
+        "diamond",
+        "square",
+        "triangle",
+        "blank",
+        "blank"
+      ]
+    ],
+    "metrics": {
+      "inferences": 1471059,
+      "time_sec": 0.193141102
+    },
+    "status": "success",
+    "logs": []
+  },
+  "puzzle_215": {
+    "grid": [
+      [
+        "square",
+        "blank",
+        "diamond",
+        "triangle",
+        "blank",
+        "circle"
+      ],
+      [
+        "triangle",
+        "diamond",
+        "square",
+        "circle",
+        "blank",
+        "blank"
+      ],
+      [
+        "blank",
+        "triangle",
+        "blank",
+        "square",
+        "circle",
+        "diamond"
+      ],
+      [
+        "blank",
+        "square",
+        "circle",
+        "blank",
+        "diamond",
+        "triangle"
+      ],
+      [
+        "diamond",
+        "circle",
+        "blank",
+        "blank",
+        "triangle",
+        "square"
+      ],
+      [
+        "circle",
+        "blank",
+        "triangle",
+        "diamond",
+        "square",
+        "blank"
+      ]
+    ],
+    "metrics": {
+      "inferences": 1460713,
+      "time_sec": 0.18288501499999998
+    },
+    "status": "success",
+    "logs": []
+  },
+  "puzzle_251": {
+    "grid": [
+      [
+        "square",
+        "triangle",
+        "circle",
+        "diamond",
+        "blank",
+        "blank"
+      ],
+      [
+        "circle",
+        "diamond",
+        "square",
+        "blank",
+        "blank",
+        "triangle"
+      ],
+      [
+        "blank",
+        "circle",
+        "triangle",
+        "square",
+        "diamond",
+        "blank"
+      ],
+      [
+        "blank",
+        "square",
+        "blank",
+        "triangle",
+        "circle",
+        "diamond"
+      ],
+      [
+        "diamond",
+        "blank",
+        "blank",
+        "circle",
+        "triangle",
+        "square"
+      ],
+      [
+        "triangle",
+        "blank",
+        "diamond",
+        "blank",
+        "square",
+        "circle"
+      ]
+    ],
+    "metrics": {
+      "inferences": 496778,
+      "time_sec": 0.07487669500000002
+    },
+    "status": "success",
+    "logs": []
+  }
+}
