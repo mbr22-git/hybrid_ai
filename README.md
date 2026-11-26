@@ -49,7 +49,7 @@ I ran a comparison between a pure end-to-end GenAI solver and this Hybrid system
 | **Accuracy** | ~30% (Complex Grids)  | **100%**                   | **Reliability**    |
 | **Time**     | ~275 Seconds          | **0.26 Seconds**           | **1,000x Speedup** |
 | **Tokens**   | ~29,000               | ~1,600                     | **95% Reduction**  |
-| **Cost**     | ~£4.50 (est. burn)    | **£0.69**                  | **650% Savings**   |
+| **Cost**     | ~£4.50 (est. burn)    | **£0.69**                  | **85% Saving**   |
 
 ---
 
